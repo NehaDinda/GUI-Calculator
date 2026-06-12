@@ -19,3 +19,4 @@ Prevents users from entering invalid mathematical expressions
 Detects and handles division by zero gracefully
 Displays appropriate error messages for invalid operations
 Prevents multiple decimal points within the same number to ensure accurate calculations
+<img width="809" height="920" alt="Screenshot 2026-06-12 145000" src="https://github.com/user-attachments/assets/de402f5d-5be5-4cd8-8141-e792fb791180" />
